@@ -1,0 +1,47 @@
+
+@import url(../estilos/nav.css); 
+@import url(../estilos/hero.css); 
+@import url(../estilos/nosotros.css); 
+@import url(../estilos/servicios.css); 
+@import url(../estilos/contacto.css);
+@import url(../estilos/clients.css);
+@import url(../estilos/footer.css);
+
+:root {
+    /* Colors */
+    --main-green: #00534c;
+    --main-gold: #c6b87d;
+    --bs-blue:#00534c ;
+    
+  }
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 62.5%;
+    overflow-x: hidden;
+    
+}
+
+html{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    
+}
+#scrollUp {
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background:#c39b4e;;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    border-radius: 30px;
+
+  }
